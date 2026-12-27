@@ -10,7 +10,7 @@ not merged into them.
 
 | Feed | Routes | Trips/day | Stops | Shape points | ZIP |
 |------|-------:|----------:|------:|-------------:|-----|
-| [`mtc/`](mtc) — MTC buses | 1,135 | 51,743 | 3,834 | 1,020,604 | [`chennai-one-mtc-gtfs.zip`](../chennai-one-mtc-gtfs.zip) |
+| [`mtc/`](mtc) — MTC buses | 1,117 | 49,953 | 5,438 | 1,644,515 | [`chennai-one-mtc-gtfs.zip`](../chennai-one-mtc-gtfs.zip) |
 | [`cmrl/`](cmrl) — CMRL Metro (Blue, Green, Yellow) | 4 | 749 + Yellow every 10–15 min | 51 | 5,047 | [`chennai-one-cmrl-gtfs.zip`](../chennai-one-cmrl-gtfs.zip) |
 | [`suburban/`](suburban) — Southern Railway suburban + MRTS | 753 | 576 Mon–Sat · 591 Sun | 105 | 160,847 | [`chennai-one-suburban-gtfs.zip`](../chennai-one-suburban-gtfs.zip) |
 
@@ -36,6 +36,23 @@ a track-matched shape for each trip, which `data/srr/` does not have.
 MTC trips also carry a `service_tier` column (ORDINARY, EXECUTIVE, EXPRESS, AC,
 SPECIAL, NON_AC) — the board type the operator runs the trip under. It is an
 extra column, ignored by any standard GTFS reader.
+
+### MTC buses: rebuilt from MTC's own GTFS (27 December 2026)
+
+The `mtc/` feed is now MTC's own timetable, not Chennai One's:
+
+- **Stops, stop order and times** are from the GTFS of MTC's ITS system: every scheduled trip of every
+  direction, at MTC's minute, at MTC's stop positions (one stop per side of the road).
+- **Shapes** are the road paths MTC publishes for each direction on its commuter site, for 3,872 of 3,922
+  patterns; the other 50, where that path does not pass the stops, are routed on OpenStreetMap roads.
+- **Ids are kept**: a stop that was in this feed keeps its `stop_id` (3,212 of 5,438); the others are `SM` + MTC's
+  station id. `route_id` is still the service number.
+- `service_tier`, `vehicle_number` and `vehicle_fuel` come from buses observed running the same trip, 13-26 December
+  2026: MTC's file does not give them. Blank or ORDINARY where a trip was not seen.
+- Trips that are not in MTC's timetable are gone (route 21LCT is kept: its buses were seen running).
+
+The sections below on variants, launched routes and the A/C timetable describe how the feed was made before that date.
+The per-stop fare files refer to the earlier Chennai One workings.
 
 ### MTC AC trips from MTC's A/C timetable
 
