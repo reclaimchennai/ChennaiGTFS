@@ -49952,3 +49952,114 @@ M33762-S-UP-167106,V51XCT,Regular,0,shp_M33762,Thyagaraya Nagar To Nehru Nagar,E
 M33762-S-UP-131089,V51XCT,Regular,0,shp_M33762,Thyagaraya Nagar To Nehru Nagar,EXECUTIVE,L0346,0,diesel
 M34736-S-DOWN-167082,V51XCT,Regular,1,shp_M34736,Nehru Nagar To Thyagaraya Nagar,EXECUTIVE,,0,
 M34736-S-DOWN-167091,V51XCT,Regular,1,shp_M34736,Nehru Nagar To Thyagaraya Nagar,EXECUTIVE,,0,
+M993401-S-UP-P0620,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P0700,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P0740,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P0820,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P0900,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P1025,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P1105,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P1145,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P1225,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P1315,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P1425,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P1505,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P1545,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P1625,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M993401-S-UP-P1705,29T,Regular,0,shp_M993401,K. Kannadasan Nagar To Thiruvanmiyur,EXECUTIVE,,1,electric
+M994933-S-DOWN-P0810,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P0855,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P0950,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1030,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1110,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1225,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1305,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1345,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1425,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1505,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1620,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1700,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1740,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1820,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M994933-S-DOWN-P1900,29T,Regular,1,shp_M994933,Thiruvanmiyur To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M997560-S-UP-P0440,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P0510,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P0540,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P0610,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P0640,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P0815,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P0900,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P0920,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1000,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1020,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1152,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1252,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1302,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1310,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1352,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1402,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1410,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1420,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1510,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1520,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1700,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1745,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1805,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1845,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M997560-S-UP-P1905,162,Regular,0,shp_M997560,K. Kannadasan Nagar To Pattabiram Terminal,EXECUTIVE,,1,electric
+M995060-S-DOWN-P0705,162,Regular,1,shp_M995060,Pattabiram Terminal To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M995060-S-DOWN-P0805,162,Regular,1,shp_M995060,Pattabiram Terminal To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M995060-S-DOWN-P1115,162,Regular,1,shp_M995060,Pattabiram Terminal To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M995060-S-DOWN-P1215,162,Regular,1,shp_M995060,Pattabiram Terminal To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M995060-S-DOWN-P1505,162,Regular,1,shp_M995060,Pattabiram Terminal To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M995060-S-DOWN-P1610,162,Regular,1,shp_M995060,Pattabiram Terminal To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M995060-S-DOWN-P1710,162,Regular,1,shp_M995060,Pattabiram Terminal To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M995060-S-DOWN-P1900,162,Regular,1,shp_M995060,Pattabiram Terminal To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M995060-S-DOWN-P2005,162,Regular,1,shp_M995060,Pattabiram Terminal To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M995060-S-DOWN-P2100,162,Regular,1,shp_M995060,Pattabiram Terminal To K. Kannadasan Nagar,EXECUTIVE,,1,electric
+M997650-E-UP-P0600,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997650-E-UP-P0710,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997650-E-UP-P0835,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997650-E-UP-P0950,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997650-E-UP-P1105,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997650-E-UP-P1215,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997650-E-UP-P1340,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997650-E-UP-P1455,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997650-E-UP-P1620,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997650-E-UP-P1740,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997650-E-UP-P1915,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997650-E-UP-P2050,S65,Regular,0,shp_M997650,Moolakadai To M.K.B. Nagar East,EXPRESS,,0,diesel
+M997385-E-DOWN-P0635,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M997385-E-DOWN-P0755,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M997385-E-DOWN-P0915,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M997385-E-DOWN-P1025,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M997385-E-DOWN-P1140,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M997385-E-DOWN-P1305,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M997385-E-DOWN-P1420,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M997385-E-DOWN-P1540,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M997385-E-DOWN-P1700,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M997385-E-DOWN-P1825,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M997385-E-DOWN-P2000,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M997385-E-DOWN-P2135,S65,Regular,1,shp_M997385,M.K.B. Nagar East To Moolakadai,EXPRESS,,0,diesel
+M993252-O-UP-P0755,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M993252-O-UP-P0845,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M993252-O-UP-P1000,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M993252-O-UP-P1055,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M993252-O-UP-P1200,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M993252-O-UP-P1250,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M993252-O-UP-P1415,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M993252-O-UP-P1455,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M993252-O-UP-P1625,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M993252-O-UP-P1715,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M993252-O-UP-P1850,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M993252-O-UP-P1935,133,Regular,0,shp_M993252,K. Kannadasan Nagar To Island Ground,ORDINARY,,0,diesel
+M995534-O-DOWN-P0845,133,Regular,1,shp_M995534,Island Ground To K. Kannadasan Nagar,ORDINARY,,0,diesel
+M995534-O-DOWN-P0945,133,Regular,1,shp_M995534,Island Ground To K. Kannadasan Nagar,ORDINARY,,0,diesel
+M995534-O-DOWN-P1100,133,Regular,1,shp_M995534,Island Ground To K. Kannadasan Nagar,ORDINARY,,0,diesel
+M995534-O-DOWN-P1150,133,Regular,1,shp_M995534,Island Ground To K. Kannadasan Nagar,ORDINARY,,0,diesel
+M995534-O-DOWN-P1315,133,Regular,1,shp_M995534,Island Ground To K. Kannadasan Nagar,ORDINARY,,0,diesel
+M995534-O-DOWN-P1350,133,Regular,1,shp_M995534,Island Ground To K. Kannadasan Nagar,ORDINARY,,0,diesel
+M995534-O-DOWN-P1520,133,Regular,1,shp_M995534,Island Ground To K. Kannadasan Nagar,ORDINARY,,0,diesel
+M995534-O-DOWN-P1550,133,Regular,1,shp_M995534,Island Ground To K. Kannadasan Nagar,ORDINARY,,0,diesel
+M995534-O-DOWN-P1740,133,Regular,1,shp_M995534,Island Ground To K. Kannadasan Nagar,ORDINARY,,0,diesel
+M995534-O-DOWN-P1830,133,Regular,1,shp_M995534,Island Ground To K. Kannadasan Nagar,ORDINARY,,0,diesel

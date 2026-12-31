@@ -1116,3 +1116,7 @@ V51,V51,Thyagaraya Nagar To Kilambakkam Bus Terminus,3,MTC
 V51CT,V51CT,Velachery To Medavakkam,3,MTC
 V51X,V51X,Nehru Nagar To Kilambakkam Bus Terminus,3,MTC
 V51XCT,V51XCT,Kilambakkam Bus Terminus To Nehru Nagar,3,MTC
+29T,29T,K. Kannadasan Nagar To Thiruvanmiyur,3,MTC
+162,162,K. Kannadasan Nagar To Pattabiram Terminal,3,MTC
+S65,S65,Moolakadai To M.K.B. Nagar East,3,MTC
+133,133,K. Kannadasan Nagar To Island Ground,3,MTC
